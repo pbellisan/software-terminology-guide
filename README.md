@@ -1,0 +1,1 @@
+# software-terminology-guide
